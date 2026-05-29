@@ -1,0 +1,196 @@
+═══════════════════════════════════════════════════════════════════
+   PRITAM AI - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════════
+
+🚀 FASTEST WAY TO GET STARTED (5 Minutes)
+
+───────────────────────────────────────────────────────────────────
+STEP 1: INSTALL NODE.JS & PYTHON
+───────────────────────────────────────────────────────────────────
+
+✅ Download Node.js: https://nodejs.org/
+   • Download the LTS version
+   • Run installer
+   • Accept all defaults
+
+✅ Download Python: https://python.org/
+   • Download Python 3.11
+   • ⚠️ IMPORTANT: Check "Add Python to PATH"
+   • Install
+
+✅ Verify installation:
+   Open Command Prompt (cmd) and type:
+
+   node --version
+   python --version
+
+   Both should show version numbers.
+
+───────────────────────────────────────────────────────────────────
+STEP 2: INSTALL DEPENDENCIES
+───────────────────────────────────────────────────────────────────
+
+Open Command Prompt in the PritamAI folder and run:
+
+   cd PritamAI
+   npm install
+
+Then install Python packages:
+
+   cd python-engine
+   pip install -r requirements.txt
+   cd ..
+
+For browser automation:
+
+   playwright install
+
+───────────────────────────────────────────────────────────────────
+STEP 3: GET API KEY (GEMINI - FREE!)
+───────────────────────────────────────────────────────────────────
+
+1. Go to: https://aistudio.google.com/app/apikey
+
+2. Click "Create API Key"
+
+3. Copy the key (looks like: AIza......)
+
+4. In PritamAI folder, copy .env.example to .env:
+
+   copy .env.example .env
+
+5. Open .env in Notepad
+
+6. Replace this line:
+   GEMINI_API_KEY=your_gemini_key_here
+
+   With your actual key:
+   GEMINI_API_KEY=AIza......
+
+7. Save and close
+
+───────────────────────────────────────────────────────────────────
+STEP 4: CREATE JAVASCRIPT FILES
+───────────────────────────────────────────────────────────────────
+
+⚠️ IMPORTANT: The project includes .md files with all the code.
+
+You need to create these .js files manually:
+
+1. Open CODE_FILES.md
+2. Copy each code block
+3. Create the corresponding .js file
+4. Paste the code
+
+Required files:
+- electron-app/main.js
+- backend/server.js
+- backend/routes/ai-routes.js
+- backend/routes/automation-routes.js
+- backend/routes/vision-routes.js
+- backend/services/ai-service.js
+- frontend/utils/app.js
+- frontend/utils/voice-manager.js
+- frontend/utils/ai-manager.js
+- frontend/components/views.js
+
+All code is provided in CODE_FILES.md!
+
+───────────────────────────────────────────────────────────────────
+STEP 5: RUN PRITAM AI
+───────────────────────────────────────────────────────────────────
+
+In the PritamAI folder, run:
+
+   npm start
+
+The app will open!
+
+───────────────────────────────────────────────────────────────────
+STEP 6: TEST VOICE
+───────────────────────────────────────────────────────────────────
+
+1. When app opens, you'll hear:
+   "नमस्ते, मैं प्रितम एआई हूं। आज मैं आपकी कैसे मदद कर सकती हूं?"
+
+2. Try saying (if microphone is enabled):
+   "Hey Pritam"
+   "Hello"
+   "नमस्ते"
+
+3. Or type in the chat box
+
+───────────────────────────────────────────────────────────────────
+COMMON COMMANDS TO TRY
+───────────────────────────────────────────────────────────────────
+
+Voice Commands:
+• "समय क्या है?"          (What time is it?)
+• "Chrome खोलो"           (Open Chrome)
+• "Volume बढ़ाओ"          (Increase volume)
+• "Screenshot लो"         (Take screenshot)
+
+Type Commands (in chat):
+• "Tell me about yourself"
+• "What can you do?"
+• "Help me"
+
+───────────────────────────────────────────────────────────────────
+TROUBLESHOOTING
+───────────────────────────────────────────────────────────────────
+
+❌ "Python not found"
+   → Add Python to PATH, restart cmd
+
+❌ "GEMINI_API_KEY not found"
+   → Check .env file has correct key
+
+❌ "npm install" fails
+   → Run: npm install --force
+
+❌ Voice not speaking
+   → Run: pip install edge-tts
+
+❌ App won't start
+   → Check all .js files are created
+   → Check package.json exists
+   → Run: npm install
+
+───────────────────────────────────────────────────────────────────
+NEXT STEPS
+───────────────────────────────────────────────────────────────────
+
+✅ Read SETUP_GUIDE.md for detailed instructions
+✅ Read README.md for all features
+✅ Read ARCHITECTURE.md to understand how it works
+✅ Explore the settings panel in the app
+✅ Try automation features
+✅ Customize the wake word and voice
+
+───────────────────────────────────────────────────────────────────
+BUILDING EXE FILE
+───────────────────────────────────────────────────────────────────
+
+To create a standalone .exe installer:
+
+   npm run build-win
+
+Output: dist/Pritam AI Setup.exe
+
+Install this on any Windows PC - no setup needed!
+
+───────────────────────────────────────────────────────────────────
+HELP & SUPPORT
+───────────────────────────────────────────────────────────────────
+
+📖 Full Docs: Read SETUP_GUIDE.md
+🐛 Issues: Check troubleshooting section
+💬 Questions: Read README.md FAQ section
+
+═══════════════════════════════════════════════════════════════════
+
+🎉 READY TO USE PRITAM AI!
+
+Say "Hey Pritam" and start controlling your PC with voice!
+
+═══════════════════════════════════════════════════════════════════
